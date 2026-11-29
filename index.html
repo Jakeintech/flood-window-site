@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flood Window — should I flood tonight?</title>
+<meta name="description" content="A backyard rink app that answers one question: should I flood tonight? It learns your rink's own rhythm, and it tells you when it doesn't know.">
+<link rel="stylesheet" href="style.css">
+<body><div class="wrap">
+<header><div class="mark"></div>
+<h1>Should I flood tonight?</h1>
+<p class="lede">That is the only question Flood Window answers. Not the weather — the decision.</p>
+</header>
+
+<p>Every backyard rink keeper has done the same thing: screenshot the ten-day forecast, post it to a forum, and ask someone whether tonight is the night. The advice comes back, and it contradicts itself. The rink manufacturers can't agree either — their published flooding temperatures range from −5&nbsp;°C to −15&nbsp;°C.</p>
+
+<p>Flood Window is an attempt to settle it with evidence instead of folklore.</p>
+
+<h2>Three answers, and one of them is "I don't know"</h2>
+<div class="verdicts">
+  <div class="verdict"><b>Flood tonight.</b><span>Your rink's own rhythm and tonight's forecast agree.</span></div>
+  <div class="verdict"><b>No call tonight.</b><span>Not a night it gets right often enough to call. Here are the numbers instead.</span></div>
+  <div class="verdict"><b>No forecast yet.</b><span>It needs tonight's hourly forecast for your rink.</span></div>
+</div>
+<p><strong>About half of all nights get the middle answer.</strong> That is deliberate, and it is drawn on screen at exactly the same size and weight as the other two. An app that always has an opinion is an app that is often wrong.</p>
+
+<h2>What the numbers actually are</h2>
+<div class="figures">
+  <div class="figure"><b>87.4%</b><span>Right when it calls</span></div>
+  <div class="figure"><b>82.2%</b><span>Its worst winter</span></div>
+  <div class="figure"><b>47,778</b><span>Rink-nights tested</span></div>
+</div>
+<p>Validated against the City of Montréal's own records of which outdoor rinks were watered each day, across six winters, by holding back one whole winter at a time. Those are the out-of-sample figures, and the worst one is on this page because a single average is a promise you can't keep.</p>
+
+<div class="note"><p>The common rule of thumb — "flood when it's below −7&nbsp;°C" — cannot do better than <strong>78.1%</strong> on the same data at any cutoff you pick. That gap is the only reason this app is worth having.</p></div>
+
+<h2>Your flood log is the product</h2>
+<p>Weather on its own turned out to be useless here. Across those six winters, a model given the forecast but no flooding history issued <strong>zero</strong> recommendations — every rink in a town gets the same forecast, yet the rinks disagreed with each other on 512 of 649 nights.</p>
+<p>So Flood Window learns your rink. Tap once when you run the hose, and the app gets better at your backyard specifically. It takes about a week of logging before it starts making calls.</p>
+
+<h2>What it will never do</h2>
+<table>
+<tr><th>Never says ice is safe</th><td>Not for skating, not for standing on, not for anyone</td></tr>
+<tr><th>Never predicts thickness</th><td>Only shows measurements you took yourself</td></tr>
+<tr><th>Never says "don't flood"</th><td>Only the recommend-flood call was ever validated</td></tr>
+<tr><th>Backyard rinks only</th><td>Never lakes, ponds, rivers or any natural ice</td></tr>
+</table>
+
+<h2>How it's built</h2>
+<p>Everything runs on your iPhone. There is no account, no server, no analytics and no tracking — the model, your flood log and your measurements never leave the device. The only thing it reaches out to is Apple Weather, once a day.</p>
+<p><strong>$4.99, once.</strong> No subscription, no in-app purchases, no advertising.</p>
+
+<p>Requires iPhone running iOS 26 or later. Available in English and French (Canada).</p>
+<nav><a href="./">Home</a><a href="support.html">Support</a><a href="privacy-policy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+<footer>Flood Window is made by Denvered. Weather data from Apple Weather. Validated against Ville de Montréal open data (patinoires-historique, CC-BY 4.0).<br><br>Flood Window makes no judgement about whether ice is safe to skate on, and is for constructed backyard rinks only — never lakes, ponds or rivers.</footer>
+</div></body></html>

@@ -1,0 +1,52 @@
+/* Flood Window — the app's own tokens, so the site and the product look like one thing.
+   Night instrument: one dark ground, one ink, no accent hue in the chrome. */
+:root {
+  --ground: #0E1116;
+  --surface: #1B1F26;
+  --ink: #F4F6F8;
+  --quiet: #A1A8B2;
+  --hairline: rgba(255,255,255,.12);
+  --freeze: #2A62B5;
+  --thaw: #985026;
+  --measure: 34rem;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font: 400 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  padding: 0 16px 96px;
+}
+.wrap { max-width: var(--measure); margin: 0 auto; }
+header { padding: 72px 0 8px; }
+.mark {
+  width: 60px; height: 48px; border-radius: 16px;
+  background: linear-gradient(to bottom, var(--ink) 0 58%, #14325C 58% 100%);
+  margin-bottom: 28px;
+}
+h1 { font-size: clamp(2.1rem, 7vw, 3rem); line-height: 1.05; letter-spacing: -.025em; font-weight: 800; margin: 0 0 .5em; }
+h2 { font-size: 1.3rem; font-weight: 700; letter-spacing: -.01em; margin: 2.6em 0 .5em; }
+h3 { font-size: 1.05rem; font-weight: 600; margin: 2em 0 .3em; }
+p, li { color: var(--quiet); }
+p { margin: 0 0 1.1em; }
+strong { color: var(--ink); font-weight: 600; }
+a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.lede { font-size: 1.15rem; color: var(--quiet); }
+.verdicts { display: grid; gap: 8px; margin: 2em 0; }
+.verdict { padding: 18px 20px; border-radius: 20px; background: var(--surface); }
+.verdict b { display: block; font-size: 1.25rem; color: var(--ink); letter-spacing: -.02em; }
+.verdict span { font-size: .95rem; color: var(--quiet); }
+.figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 20px; margin: 2em 0; }
+.figure b { display: block; font-size: 2rem; font-weight: 700; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.figure span { font-size: .8rem; color: var(--quiet); text-transform: uppercase; letter-spacing: .06em; }
+hr { border: 0; border-top: 1px solid var(--hairline); margin: 3em 0; }
+nav { margin: 3.5em 0 0; font-size: .95rem; }
+nav a { margin-right: 1.3em; color: var(--quiet); }
+footer { margin-top: 4em; padding-top: 2em; border-top: 1px solid var(--hairline); font-size: .85rem; color: var(--quiet); }
+.note { border-left: 2px solid var(--freeze); padding-left: 18px; margin: 2em 0; }
+table { width: 100%; border-collapse: collapse; margin: 1.5em 0; font-size: .95rem; }
+th, td { text-align: left; padding: 10px 0; border-bottom: 1px solid var(--hairline); color: var(--quiet); }
+th { color: var(--ink); font-weight: 600; }
+td:last-child, th:last-child { text-align: right; font-variant-numeric: tabular-nums; }
