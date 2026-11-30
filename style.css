@@ -21,7 +21,7 @@ body {
 }
 .wrap { max-width: var(--measure); margin: 0 auto; }
 header { padding: 72px 0 8px; }
-.mark { width: 64px; height: 64px; display: block; margin-bottom: 28px; }
+.mark { width: 64px; height: 64px; display: block; border-radius: 15px; margin-bottom: 28px; }
 /* Three phone captures, side by side where there is room and scrollable where there
    is not. They are unretouched shots of the running app, which is the point of them. */
 .shots {
