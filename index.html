@@ -6,7 +6,11 @@
 <meta name="description" content="A backyard rink app that answers one question: should I flood tonight? It learns your rink's own rhythm, and it tells you when it doesn't know.">
 <link rel="stylesheet" href="style.css">
 <body><div class="wrap">
-<header><div class="mark"></div>
+<header><svg class="mark" width="64" height="64" viewBox="0 0 1024 1024" role="img" aria-label="Flood Window">
+  <rect width="1024" height="1024" rx="229" fill="#0E1116"/>
+  <path d="M512 132 L728.7 468.1 A258 258 0 1 1 295.3 468.1 Z" fill="#2A62B5"/>
+  <rect x="212" y="584" width="600" height="48" fill="#F4F6F8"/>
+</svg>
 <h1>Should I flood tonight?</h1>
 <p class="lede">That’s the only question Flood Window answers. Not the weather, the decision.</p>
 </header>
@@ -15,13 +19,19 @@
 
 <p>Flood Window is an attempt to settle it with evidence instead of folklore.</p>
 
+<div class="shots">
+  <figure><img src="shots/1-flood.png" alt="The Tonight screen reading Flood tonight, with the night's forecast below it." width="450" height="978" loading="lazy"><figcaption>It says flood.</figcaption></figure>
+  <figure><img src="shots/2-nocall.png" alt="The Tonight screen reading No call tonight, with the forecast and degree-hours shown instead." width="450" height="978" loading="lazy"><figcaption>It says it doesn't know.</figcaption></figure>
+  <figure><img src="shots/5-accuracy.png" alt="The Accuracy screen showing the pooled figure, the worst winter, and every winter measured separately." width="450" height="978" loading="lazy"><figcaption>It shows its working.</figcaption></figure>
+</div>
+
 <h2>Three answers, and one of them is "I don't know"</h2>
 <div class="verdicts">
   <div class="verdict"><b>Flood tonight.</b><span>Your rink's own rhythm and tonight's forecast agree.</span></div>
   <div class="verdict"><b>No call tonight.</b><span>Not a night it gets right often enough to call. Here are the numbers instead.</span></div>
   <div class="verdict"><b>No forecast yet.</b><span>It needs tonight's hourly forecast for your rink.</span></div>
 </div>
-<p><strong>About half of all nights get the middle answer.</strong> That is deliberate, and it is drawn on screen at exactly the same size and weight as the other two. An app that always has an opinion is an app that is often wrong.</p>
+<p><strong>About half of all nights get the middle answer.</strong> That's on purpose, and it's drawn on screen at exactly the same size and weight as the other two. An app that always has an opinion is an app that is often wrong.</p>
 
 <h2>What the numbers actually are</h2>
 <div class="figures">

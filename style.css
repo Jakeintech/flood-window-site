@@ -21,10 +21,21 @@ body {
 }
 .wrap { max-width: var(--measure); margin: 0 auto; }
 header { padding: 72px 0 8px; }
-.mark {
-  width: 60px; height: 48px; border-radius: 16px;
-  background: linear-gradient(to bottom, var(--ink) 0 58%, #14325C 58% 100%);
-  margin-bottom: 28px;
+.mark { width: 64px; height: 64px; display: block; margin-bottom: 28px; }
+/* Three phone captures, side by side where there is room and scrollable where there
+   is not. They are unretouched shots of the running app, which is the point of them. */
+.shots {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 2.4em 0;
+}
+.shots figure { margin: 0; }
+.shots img {
+  width: 100%; height: auto; display: block;
+  border-radius: 14px; border: 1px solid var(--hairline);
+}
+.shots figcaption { margin-top: 10px; font-size: .85rem; color: var(--quiet); }
+@media (max-width: 30rem) {
+  .shots { grid-template-columns: 1fr; gap: 28px; max-width: 18rem; }
+  .shots figcaption { text-align: center; }
 }
 h1 { font-size: clamp(2.1rem, 7vw, 3rem); line-height: 1.05; letter-spacing: -.025em; font-weight: 800; margin: 0 0 .5em; }
 h2 { font-size: 1.3rem; font-weight: 700; letter-spacing: -.01em; margin: 2.6em 0 .5em; }
