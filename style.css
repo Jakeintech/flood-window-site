@@ -44,6 +44,10 @@ p, li { color: var(--quiet); }
 p { margin: 0 0 1.1em; }
 strong { color: var(--ink); font-weight: 600; }
 a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.eyebrow {
+  margin: 0 0 .6em; font-size: .8rem; font-weight: 600; letter-spacing: .09em;
+  text-transform: uppercase; color: var(--quiet);
+}
 .lede { font-size: 1.15rem; color: var(--quiet); }
 .verdicts { display: grid; gap: 8px; margin: 2em 0; }
 .verdict { padding: 18px 20px; border-radius: 20px; background: var(--surface); }
